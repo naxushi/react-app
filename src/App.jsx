@@ -9,7 +9,7 @@ import Header from "./components/Header";
 import Home from "./pages/Home";
 import Profile from "./pages/Profile";
 import Settings from "./pages/Settings";
-import Info from "./pages/Info";
+import About from "./pages/Info";
 import WeatherPage from "./pages/WeatherPage";
 import CurrencyPage from "./pages/CurrencyPage";
 
@@ -26,7 +26,7 @@ const { theme } = useTheme();
               <Route path="/" element={<Home />} />
               <Route path="/profile" element={<Profile />} />
               <Route path="/settings" element={<Settings />} />
-              <Route path="/info" element={<Info />} />
+              <Route path="/info" element={<About />} />
               <Route path="/weather" element={<WeatherPage />} />
               <Route path="/currency" element={<CurrencyPage />} />
             </Routes>
