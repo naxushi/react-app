@@ -60,8 +60,8 @@ function CurrencyPage() {
                                     </div>
                                     <div>
                                         <strong>{currency.value.toFixed(2)}Руб</strong>
-                                        <p>{difference > 0 ? "+" : difference < 0 ? "-" : "——"}
-                                        {" "}
+                                        <p className={difference > 0 ? "up" : difference < 0 ? "down" : "flat"}>
+                                        {difference > 0 ? "+" : difference < 0 ? "-" : "——"}{" "}
                                         {Math.abs(difference).toFixed(4)} Руб
                                         </p>
                                     </div>

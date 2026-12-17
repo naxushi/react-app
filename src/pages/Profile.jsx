@@ -1,8 +1,11 @@
 import { useState } from "react";
 import ProfileCard from "../components/ProfileCard";
 import Post from "../components/Post";
+import { useUser } from "../context/UserContext";
 
 function Profile() {
+    const { userName } = useUser();
+
     const [posts, setPosts] = useState(() => {
         const savedPost = localStorage.getItem("posts");
         if (savedPost) {
@@ -22,7 +25,7 @@ function Profile() {
             id: Date.now(),
             title: title,
             text: text,
-            author: "lily"
+            author: userName
         };
         
         const updatedPosts = [...posts, newPost];

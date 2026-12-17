@@ -3,7 +3,7 @@ import { useUser } from "../context/UserContext";
 import Post from "./Post";
 
 function ProfileCard() {
-    const {userName, avatar} = useState();
+    const { userName, avatar } = useUser();
     return ( 
         <section className="profile-card">
             <div className="profile">
